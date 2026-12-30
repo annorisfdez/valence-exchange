@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#f5f3ff"/>
+  <rect x="0" y="0" width="32" height="32" fill="#5b00ff"/>
+  <rect x="32" y="32" width="32" height="32" fill="#5b00ff"/>
+  <text x="16" y="21" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-weight="700" font-size="22" fill="#f5f3ff">&gt;</text>
+  <text x="48" y="21" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-weight="700" font-size="22" fill="#5b00ff">&lt;</text>
+  <text x="16" y="53" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-weight="700" font-size="22" fill="#5b00ff">&lt;</text>
+  <text x="48" y="53" text-anchor="middle" dominant-baseline="middle" font-family="monospace" font-weight="700" font-size="22" fill="#f5f3ff">&gt;</text>
+</svg>

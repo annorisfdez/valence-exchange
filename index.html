@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>valenceExchange · generative art by kinetikarchive</title>
+  <meta name="description" content="valenceExchange by kinetikarchive: generative visuals built on two values and nothing else. A modern yin and yang of contrasts that swap positions and contaminate each other, but never merge.">
+  <meta name="author" content="Mateo Valdivia / kinetikarchive">
+  <meta name="theme-color" content="#f5f3ff">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400..800&display=swap" rel="stylesheet">
+</head>
+<body class="is-loading">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="sr-only" aria-live="polite" aria-atomic="true" data-live=""></div>
+
+  <div class="loader" aria-hidden="true">
+    <pre class="loader__bits"></pre>
+    <div class="loader__core">
+      <p class="loader__bin mono">0000000</p>
+      <p class="loader__pct"><span>000</span></p>
+      <p class="loader__rule mono">two values, nothing else</p>
+    </div>
+  </div>
+
+  <header class="hud">
+    <a class="hud__logo" href="#top" data-magnetic="">valence<b>Exchange</b></a>
+    <div class="hud__right">
+      <nav class="tags" aria-label="Alphabet">
+        <button class="tag" type="button" data-set="plus" aria-pressed="false" aria-label="+/- plus and minus"><span class="tag__t" aria-hidden="true">+</span><span class="tag__s" aria-hidden="true">/</span><span class="tag__f" aria-hidden="true">-</span></button>
+        <button class="tag" type="button" data-set="bin" aria-pressed="false" aria-label="0/1 zero and one"><span class="tag__t" aria-hidden="true">0</span><span class="tag__s" aria-hidden="true">/</span><span class="tag__f" aria-hidden="true">1</span></button>
+        <button class="tag" type="button" data-set="cmp" aria-pressed="true" aria-label="&gt;/&lt; greater and less than"><span class="tag__t" aria-hidden="true">&gt;</span><span class="tag__s" aria-hidden="true">/</span><span class="tag__f" aria-hidden="true">&lt;</span></button>
+      </nav>
+      <button class="pause" type="button" aria-pressed="false" aria-label="Pause animations" data-pause="">
+        <span class="pause__i" aria-hidden="true"></span><span class="pause__t mono" aria-hidden="true">pause</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="bits" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><span class="bits__n mono">000</span></div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero__field" role="img" aria-label="A generative field of cells that keeps changing: each cell shows one of the two signs of the selected alphabet."></canvas>
+      <div class="hero__inner">
+        <p class="hero__kicker mono"><span>kinetikarchive</span><span>generative visuals</span></p>
+        <h1 class="hero__title" id="hero-title" aria-label="valenceExchange">
+          <span class="hero__line" aria-hidden="true"><span class="hero__word" data-split="">valence</span></span>
+          <span class="hero__line hero__line--2" aria-hidden="true"><span class="hero__word" data-split="">Exchange</span></span>
+        </h1>
+        <div class="hero__aside">
+          <p class="hero__lede">A modern yin and yang. Two values, nothing else.</p>
+          <p class="hero__hint mono"><span class="only-fine">click the field to send a wave through it</span><span class="only-touch">tap the field to send a wave through it</span></p>
+        </div>
+        <div class="hero__foot mono">
+          <a class="hero__scroll" href="#concept"><i aria-hidden="true"></i>scroll</a>
+          <span class="hero__code">contrasts that swap places, <em data-glyph="t">&gt;</em> never merge <em data-glyph="f">&lt;</em></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement" id="concept" aria-labelledby="concept-h">
+      <h2 class="label mono" id="concept-h"><span aria-hidden="true">01</span> Concept</h2>
+      <p class="statement__lead" data-words="">The system knows <b class="chip" data-chip="two values">two values</b> and <b class="chip chip--f" data-chip="nothing else">nothing else</b>.</p>
+      <div class="statement__cols">
+        <p data-reveal="">Elements enter the scene, attract, exclude each other and leave it, all following the same rule. The character of each configuration never lies in the single signs, but in the way they combine.</p>
+        <p data-reveal="">A modern yin and yang: a system of contrasts that swap positions and contaminate each other, but never merge. Instead of resting in balance, it keeps rebuilding it from scratch.</p>
+      </div>
+    </section>
+
+    <section class="above" id="above" aria-labelledby="above-h">
+      <div class="above__pin">
+        <canvas class="above__field" role="img" aria-label="The same field seen from far away, like an aerial view: two colours sharing one territory, their borders shifting."></canvas>
+        <div class="above__copy">
+          <p class="label mono" aria-hidden="true"><span>02</span> From above</p>
+          <h2 class="h2" id="above-h" data-lines="">Seen from above,<br>it looks like a society.</h2>
+          <p class="above__txt">Opposing sides that swap positions, contaminate each other and share the same ecosystem. No side wins for long, and neither ever disappears.</p>
+        </div>
+        <p class="above__alt mono" aria-hidden="true"><span>altitude</span><span data-alt="">1200 m</span></p>
+      </div>
+    </section>
+
+    <section class="rule" id="behaviour" aria-labelledby="behaviour-h">
+      <div class="rule__pin">
+        <div class="rule__head">
+          <p class="label mono" aria-hidden="true"><span>03</span> Behaviour</p>
+          <h2 class="h2" id="behaviour-h" data-lines="">One rule,<br>four verbs.</h2>
+        </div>
+        <div class="rule__body">
+          <ol class="rule__steps">
+            <li class="step is-active">
+              <span class="step__n mono" aria-hidden="true">01</span>
+              <h3 class="step__v">Enter</h3>
+              <p>Nothing is created. Cells slide into the frame from its edges, each already carrying one of the two values. There is no third.</p>
+              <span class="step__bar" aria-hidden="true"><i></i></span>
+            </li>
+            <li class="step">
+              <span class="step__n mono" aria-hidden="true">02</span>
+              <h3 class="step__v">Attract</h3>
+              <p>Similar values look for each other. Lone cells become groups, groups become territories.</p>
+              <span class="step__bar" aria-hidden="true"><i></i></span>
+            </li>
+            <li class="step">
+              <span class="step__n mono" aria-hidden="true">03</span>
+              <h3 class="step__v">Exclude</h3>
+              <p>Where one value ends, the other begins. Along the border they touch and contaminate each other, but there is no middle ground: they never merge.</p>
+              <span class="step__bar" aria-hidden="true"><i></i></span>
+            </li>
+            <li class="step">
+              <span class="step__n mono" aria-hidden="true">04</span>
+              <h3 class="step__v">Leave</h3>
+              <p>No configuration lasts. The field moves on: what leaves the frame isn't gone, it's somewhere else, and something new is already coming in.</p>
+              <span class="step__bar" aria-hidden="true"><i></i></span>
+            </li>
+          </ol>
+          <div class="rule__stage" aria-hidden="true">
+            <canvas class="rule__canvas"></canvas>
+            <p class="rule__read mono"><span data-rule-verb="">enter</span><span data-rule-n="">01 / 04</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pairs" id="alphabets" aria-labelledby="alphabets-h">
+      <div class="pairs__track">
+        <div class="pairs__intro">
+          <p class="label mono" aria-hidden="true"><span>04</span> Alphabets</p>
+          <h2 class="h2 h2--xl" id="alphabets-h" data-lines="">The alphabet changes, the rule stays.</h2>
+          <p class="pairs__note">Each monitor runs a version with a different pair of signs. Three screens side by side, and none of them borrows the signs of the other two.</p>
+          <p class="pairs__arrow mono" aria-hidden="true">→</p>
+        </div>
+
+        <article class="pair" data-pair="plus" aria-labelledby="p1-h">
+          <div class="pair__tag mono" aria-hidden="true"><span class="g g--t">+</span><span class="g g--s">/</span><span class="g g--f">-</span></div>
+          <figure class="pair__screen">
+            <div class="pair__frame" id="monitor-1" data-fs-target="">
+              <canvas class="pair__field" data-field="plus" role="img" aria-label="Monitor 1, generated live: amber and obsidian cells marked with plus and minus"></canvas>
+              <button class="fs-x mono" type="button" data-fs-exit="" aria-label="Exit fullscreen">close ×</button>
+            </div>
+            <figcaption class="mono"><span>monitor 1</span><button class="fs mono" type="button" data-fs="monitor-1" aria-label="View monitor 1 fullscreen"><i class="fs__i" aria-hidden="true"></i>fullscreen</button></figcaption>
+          </figure>
+          <div class="pair__meta">
+            <p class="pair__idx mono" aria-hidden="true">01 / 03</p>
+            <h3 class="pair__name" id="p1-h">Plus and minus</h3>
+            <p class="pair__txt">Two opposite charges that never cancel each other out. Their territories are big enough to recognise and small enough to keep changing hands.</p>
+            <dl class="pair__dl mono">
+              <dt>signs</dt><dd><i class="cell" style="--a:#ff5500;--b:#0c0d10">+</i><i class="cell" style="--a:#0c0d10;--b:#ff5500">-</i></dd>
+              <dt>colours</dt><dd>amber, obsidian</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="pair" data-pair="bin" aria-labelledby="p2-h">
+          <div class="pair__tag mono" aria-hidden="true"><span class="g g--f">0</span><span class="g g--s">/</span><span class="g g--t">1</span></div>
+          <figure class="pair__screen">
+            <div class="pair__frame" id="monitor-2" data-fs-target="">
+              <canvas class="pair__field" data-field="bin" role="img" aria-label="Monitor 2, generated live: ink and lime cells marked with zero and one"></canvas>
+              <button class="fs-x mono" type="button" data-fs-exit="" aria-label="Exit fullscreen">close ×</button>
+            </div>
+            <figcaption class="mono"><span>monitor 2</span><button class="fs mono" type="button" data-fs="monitor-2" aria-label="View monitor 2 fullscreen"><i class="fs__i" aria-hidden="true"></i>fullscreen</button></figcaption>
+          </figure>
+          <div class="pair__meta">
+            <p class="pair__idx mono" aria-hidden="true">02 / 03</p>
+            <h3 class="pair__name" id="p2-h">Zero and one</h3>
+            <p class="pair__txt">The smallest possible alphabet, the one every other starts from. Here the two sides are mixed almost cell by cell: a crowd, more than a map.</p>
+            <dl class="pair__dl mono">
+              <dt>signs</dt><dd><i class="cell" style="--a:#0b0e14;--b:#d4ff00">0</i><i class="cell" style="--a:#d4ff00;--b:#0b0e14">1</i></dd>
+              <dt>colours</dt><dd>ink, lime</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="pair" data-pair="cmp" aria-labelledby="p3-h">
+          <div class="pair__tag mono" aria-hidden="true"><span class="g g--t">&gt;</span><span class="g g--s">/</span><span class="g g--f">&lt;</span></div>
+          <figure class="pair__screen">
+            <div class="pair__frame" id="monitor-3" data-fs-target="">
+              <canvas class="pair__field" data-field="cmp" role="img" aria-label="Monitor 3, generated live: violet and ivory cells marked with greater than and less than"></canvas>
+              <button class="fs-x mono" type="button" data-fs-exit="" aria-label="Exit fullscreen">close ×</button>
+            </div>
+            <figcaption class="mono"><span>monitor 3</span><button class="fs mono" type="button" data-fs="monitor-3" aria-label="View monitor 3 fullscreen"><i class="fs__i" aria-hidden="true"></i>fullscreen</button></figcaption>
+          </figure>
+          <div class="pair__meta">
+            <p class="pair__idx mono" aria-hidden="true">03 / 03</p>
+            <h3 class="pair__name" id="p3-h">Greater and less than</h3>
+            <p class="pair__txt">A comparison missing its second term: each cell says which side it's on, not compared to what. The field is wide and slow, almost a map of two nations.</p>
+            <dl class="pair__dl mono">
+              <dt>signs</dt><dd><i class="cell" style="--a:#5b00ff;--b:#f5f3ff">&gt;</i><i class="cell" style="--a:#f5f3ff;--b:#5b00ff">&lt;</i></dd>
+              <dt>colours</dt><dd>violet, ivory</dd>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="play" id="playground" data-mode="bin" aria-labelledby="play-h">
+      <div class="play__head">
+        <p class="label mono" aria-hidden="true"><span>05</span> Playground</p>
+        <h2 class="h2" id="play-h" data-lines="">Pick two values.<br>The rule does the rest.</h2>
+        <p class="play__note">Choose two colours, two signs and the grain of the noise. The rule doesn't change: every cell takes one of your two values, and nothing else.</p>
+      </div>
+
+      <div class="play__body">
+        <figure class="play__screen">
+          <div class="play__frame" id="play-frame" data-fs-target="">
+            <canvas class="play__field" role="img" aria-label="Your sequence, generated live with the colours and signs you picked"></canvas>
+            <button class="fs-x mono" type="button" data-fs-exit="" aria-label="Exit fullscreen">close ×</button>
+          </div>
+          <figcaption class="mono"><span data-play-sig="">T / F</span><span>live</span></figcaption>
+        </figure>
+
+        <form class="play__ctl mono" aria-label="Playground controls" novalidate="" style="--pt: #00e5c3; --pf: #0b0e14;">
+          <fieldset class="play__row play__vals">
+            <legend>values</legend>
+            <div class="pvals">
+              <div class="pval">
+                <span class="pval__k">true</span>
+                <label class="pval__sw"><input type="color" name="tc" value="#00e5c3"></label>
+                <label class="pval__sg"><input type="text" name="t" value="T" maxlength="2" autocomplete="off" spellcheck="false"></label>
+              </div>
+              <button type="button" class="pbtn pbtn--swap" data-swap="" aria-label="Swap the two values">⇅</button>
+              <div class="pval">
+                <span class="pval__k">false</span>
+                <label class="pval__sw"><input type="color" name="fc" value="#0b0e14"></label>
+                <label class="pval__sg"><input type="text" name="f" value="F" maxlength="2" autocomplete="off" spellcheck="false"></label>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="play__row prange">
+            <label for="pg-grain">noise grain</label>
+            <input id="pg-grain" type="range" name="grain" min="0" max="100" value="49">
+            <output for="pg-grain" data-out="grain">49</output>
+          </div>
+          <div class="play__row prange">
+            <label for="pg-cols">cells across</label>
+            <input id="pg-cols" type="range" name="cols" min="8" max="96" value="40">
+            <output for="pg-cols" data-out="cols">40</output>
+          </div>
+          <div class="play__row prange">
+            <label for="pg-speed">speed</label>
+            <input id="pg-speed" type="range" name="speed" min="0" max="100" value="30">
+            <output for="pg-speed" data-out="speed">30</output>
+          </div>
+
+          <div class="play__row play__acts">
+            <button type="button" class="pbtn" data-random="">random</button>
+            <button type="button" class="pbtn pbtn--on" data-fs="play-frame" aria-label="View your sequence fullscreen"><i class="fs__i" aria-hidden="true"></i>fullscreen</button>
+            <button type="button" class="pbtn" data-save="">save png</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="trip" id="trip" data-mode="bin" aria-labelledby="trip-h">
+      <div class="trip__head">
+        <p class="label mono" aria-hidden="true"><span>06</span> Exhibited at</p>
+        <h2 class="trip__title" id="trip-h" aria-label="Flux 2026"><span data-split="" aria-hidden="true">Flux</span></h2>
+        <p class="trip__sub">valenceExchange was part of Flux 2026, the diffuse festival of contemporary art, design and architecture by Poblenou Design District, in Barcelona's Poblenou neighbourhood, on 3 and 4 October. It was shown in the festival's secret location.</p>
+      </div>
+
+      <div class="trip__film">
+        <div class="trip__clip">
+          <canvas class="trip__stage-canvas" role="img" aria-label="Documentation of valenceExchange at Flux 2026: the camera moves along the three monitors running"></canvas>
+          <p class="trip__rec mono" aria-hidden="true"><i></i><span>documentation, Flux 2026</span></p>
+        </div>
+      </div>
+
+      <p class="trip__scene" data-words="">The theme of the third edition was Umbral, beyond: past the boundaries between disciplines, spaces and ways of looking. A fair frame for a work that lives entirely on its borders.</p>
+
+      <dl class="specs specs--fest mono" aria-label="About the festival">
+        <div><dt>Festival</dt><dd>Flux, third edition</dd></div>
+        <div><dt>Dates</dt><dd>3 and 4 October 2026</dd></div>
+        <div><dt>Where</dt><dd>Poblenou, Barcelona</dd></div>
+        <div><dt>Venue</dt><dd>Secret location</dd></div>
+        <div><dt>Theme</dt><dd>Umbral</dd></div>
+        <div><dt>Organised by</dt><dd>Poblenou Design District</dd></div>
+        <div><dt>Direction and curation</dt><dd>Elena Morales</dd></div>
+        <div><dt>Programme</dt><dd>about 90 artists and designers, 25+ locations</dd></div>
+        <div><dt>Supported by</dt><dd>Fundació Disseny</dd></div>
+      </dl>
+
+      <div class="trip__photos">
+        <figure class="ph ph--a" data-ph="">
+          <div class="ph__in"><img src="/media/flux-1.png" width="1200" height="815" alt="The three monitors of valenceExchange seen from the front: violet and ivory, lime and ink, amber and obsidian" loading="lazy" decoding="async"></div>
+          <figcaption class="mono">the three alphabets, left to right: greater and less than, zero and one, plus and minus</figcaption>
+        </figure>
+        <figure class="ph ph--b" data-ph="">
+          <div class="ph__in"><img src="/media/flux-2.png" width="1200" height="800" alt="The three monitors of valenceExchange seen from the side" loading="lazy" decoding="async"></div>
+          <figcaption class="mono">valenceExchange, Flux 2026</figcaption>
+        </figure>
+        <figure class="ph ph--c" data-ph="">
+          <div class="ph__in"><img src="/media/flux-3.png" width="1200" height="706" alt="valenceExchange at Flux 2026, wide view of the installation" loading="lazy" decoding="async"></div>
+          <figcaption class="mono">valenceExchange, Flux 2026</figcaption>
+        </figure>
+      </div>
+
+      <dl class="specs mono" aria-label="About the work">
+        <div><dt>Work</dt><dd>valenceExchange</dd></div>
+        <div><dt>Artist</dt><dd>kinetikarchive (Mateo Valdivia)</dd></div>
+        <div><dt>Medium</dt><dd>generative visuals, real time</dd></div>
+        <div><dt>Setup</dt><dd>3 monitors</dd></div>
+        <div><dt>Alphabets</dt><dd>+/- &nbsp;0/1 &nbsp;&gt;/&lt;</dd></div>
+        <div><dt>Rule</dt><dd>one</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Exhibited at</dt><dd>Flux 2026, Secret location, Barcelona</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="foot" data-mode="cmp">
+    <div class="foot__marquee" aria-hidden="true"><div class="foot__row"></div></div>
+    <div class="foot__grid">
+      <p class="foot__big">Two values, nothing else.<br><span>Everything else is how they combine.</span></p>
+      <dl class="foot__cred mono">
+        <div><dt>Concept, design, code</dt><dd>kinetikarchive (Mateo Valdivia)</dd></div>
+        <div><dt>Site</dt><dd><a href="https://kinetikarchive.xyz" target="_blank" rel="noopener me">kinetikarchive.xyz</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/kinetikarchive/" target="_blank" rel="noopener me">@kinetikarchive</a></dd></div>
+        <div><dt>Privacy policy</dt><dd><a href="#top">/policy</a></dd></div>
+      </dl>
+      <a class="foot__top mono" href="#top" data-magnetic="">start over ↺</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
