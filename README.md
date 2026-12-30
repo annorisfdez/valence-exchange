@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/valence-exchange/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fvalence-exchange-111111?style=for-the-badge&labelColor=F4F4F0" alt="Launch valenceExchange" />
+  <a href="https://annorisfdez.github.io/valence-exchange/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fvalence-exchange-111111?style=for-the-badge&labelColor=F4F4F0" alt="Launch valenceExchange" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/valence-exchange/">
+  <a href="https://annorisfdez.github.io/valence-exchange/">
     <img src="valence-exchange-demo.gif" alt="valenceExchange animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/valence-exchange.git
+git clone https://github.com/annorisfdez/valence-exchange.git
 cd valence-exchange
 bun run dev
 ```
@@ -78,5 +78,5 @@ bun run dev
 ---
 
 <p align="center">
-  <strong>valenceExchange</strong> · <a href="https://github.com/annoris/valence-exchange">GitHub Repository</a> · <a href="https://annoris.github.io/valence-exchange/">Live Demo</a>
+  <strong>valenceExchange</strong> · <a href="https://github.com/annorisfdez/valence-exchange">GitHub Repository</a> · <a href="https://annorisfdez.github.io/valence-exchange/">Live Demo</a>
 </p>
